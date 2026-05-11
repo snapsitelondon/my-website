@@ -189,7 +189,6 @@ function TiltCard({
 
 function SiteOfTheDay() {
   const [current, setCurrent] = useState(0);
-  const inView = useInView(useRef(null), { once: false });
 
   useEffect(() => {
     const interval = setInterval(() => {

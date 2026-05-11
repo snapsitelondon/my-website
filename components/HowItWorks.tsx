@@ -30,7 +30,6 @@ function Step({
   step,
   title,
   body,
-  index,
 }: {
   step: string;
   title: string;
@@ -76,7 +75,6 @@ function Step({
 
 export default function HowItWorks() {
   const containerRef = useRef<HTMLDivElement>(null);
-  const lineRef = useRef<HTMLDivElement>(null);
   const titleRef = useRef(null);
   const titleInView = useInView(titleRef, { once: true, margin: "-60px" });
 
@@ -135,12 +133,12 @@ export default function HowItWorks() {
               The guarantee
             </p>
             <p className="font-display text-[clamp(24px,3vw,36px)] leading-tight tracking-tight text-text mb-6">
-              Not happy after the first month? We'll refund you, no fuss.
+              Not happy after the first month? We&apos;ll refund you, no fuss.
             </p>
             <p className="text-text-muted text-sm leading-relaxed font-sans">
-              We're confident you'll see enquiries come in quickly. But if you
-              don't think the site is worth £29 a month, just say the word and
-              we'll cancel it.
+              We&apos;re confident you&apos;ll see enquiries come in quickly. But if you
+              don&apos;t think the site is worth £29 a month, just say the word and
+              we&apos;ll cancel it.
             </p>
           </motion.div>
         </div>
