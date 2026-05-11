@@ -9,15 +9,6 @@ const words = headline.split(" ");
 export default function Hero() {
   return (
     <section className="grain relative min-h-screen flex flex-col items-center justify-center px-6 text-center overflow-hidden">
-      {/* Radial glow */}
-      <div
-        className="absolute inset-0 pointer-events-none"
-        style={{
-          background:
-            "radial-gradient(ellipse 60% 50% at 50% 60%, rgba(217,83,30,0.06) 0%, transparent 70%)",
-        }}
-      />
-
       {/* Eyebrow */}
       <motion.p
         initial={{ opacity: 0, y: 12 }}
@@ -29,7 +20,7 @@ export default function Hero() {
       </motion.p>
 
       {/* Headline */}
-      <h1 className="font-display text-[clamp(52px,8vw,96px)] leading-[1.02] tracking-tight max-w-5xl mb-8">
+      <h1 className="font-display text-[clamp(52px,8vw,96px)] leading-[1.02] tracking-tight max-w-5xl mb-8 flex flex-wrap justify-center gap-x-[0.25em] gap-y-1">
         {words.map((word, i) => (
           <motion.span
             key={i}
@@ -40,7 +31,6 @@ export default function Hero() {
               delay: 0.55 + i * 0.07,
               ease: [0.22, 1, 0.36, 1],
             }}
-            className="inline-block mr-[0.22em]"
           >
             {word}
           </motion.span>
@@ -68,7 +58,7 @@ export default function Hero() {
         <MagneticButton>
           <a
             href="#pricing"
-            className="group inline-flex items-center gap-3 px-8 py-4 bg-accent text-white font-sans font-medium text-sm tracking-wide rounded-full hover:bg-accent/90 transition-all duration-300"
+            className="group inline-flex items-center gap-3 px-8 py-4 bg-accent text-white font-sans font-medium text-sm tracking-wide rounded-xl hover:bg-accent/90 active:scale-[0.98] transition-all duration-200"
           >
             Get your free site
             <span className="transition-transform duration-300 group-hover:translate-x-1">

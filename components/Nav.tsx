@@ -32,9 +32,9 @@ export default function Nav() {
         <MagneticButton>
           <a
             href="#pricing"
-            className="text-sm font-medium tracking-wide px-5 py-2.5 rounded-full border border-accent text-accent hover:bg-accent hover:text-white transition-all duration-300"
+            className="text-sm font-medium tracking-wide px-5 py-2.5 rounded-xl bg-accent text-white hover:bg-accent/90 active:scale-[0.98] transition-all duration-200"
           >
-            Get a Quote
+            Get a quote
           </a>
         </MagneticButton>
       </div>

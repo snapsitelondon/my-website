@@ -2,7 +2,8 @@
   "permissions": {
     "allow": [
       "PowerShell(Invoke-WebRequest -Uri \"http://localhost:3000\" -UseBasicParsing -TimeoutSec 15 | Select-Object -ExpandProperty StatusCode)",
-      "Bash(git *)"
+      "Bash(git *)",
+      "Bash(npx next *)"
     ]
   }
 }
