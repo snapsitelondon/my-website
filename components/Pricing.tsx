@@ -2,7 +2,6 @@
 
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { Check } from "lucide-react";
 import MagneticButton from "./MagneticButton";
 
 const included = [
@@ -49,15 +48,6 @@ export default function Pricing() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="w-full max-w-lg bg-bg-2 border border-border rounded-3xl p-8 md:p-12 relative overflow-hidden"
         >
-          {/* Subtle glow */}
-          <div
-            className="absolute -top-20 -right-20 w-64 h-64 rounded-full pointer-events-none"
-            style={{
-              background:
-                "radial-gradient(circle, rgba(217,83,30,0.08) 0%, transparent 70%)",
-            }}
-          />
-
           {/* Setup fee callout */}
           <div className="inline-flex items-center gap-2 border border-border rounded-full px-4 py-2 mb-8">
             <div className="w-1.5 h-1.5 rounded-full bg-accent" />
@@ -83,14 +73,10 @@ export default function Pricing() {
           </div>
 
           {/* Features */}
-          <ul className="space-y-4 mb-10">
+          <ul className="mb-10 border-t border-border">
             {included.map((item) => (
-              <li key={item} className="flex items-start gap-3">
-                <Check
-                  className="text-accent mt-0.5 flex-shrink-0"
-                  size={15}
-                  strokeWidth={2.5}
-                />
+              <li key={item} className="flex items-start gap-3 py-3.5 border-b border-border">
+                <span className="text-accent font-sans text-xs mt-0.5 flex-shrink-0 select-none">—</span>
                 <span className="text-text-muted text-sm font-sans leading-snug">
                   {item}
                 </span>

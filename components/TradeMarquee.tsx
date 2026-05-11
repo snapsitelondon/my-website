@@ -22,11 +22,11 @@ const trades = [
 
 function TradeItem({ trade }: { trade: string }) {
   return (
-    <span className="flex items-center gap-6 px-2">
+    <span className="flex items-center gap-10 px-5">
       <span className="text-[clamp(13px,1.4vw,15px)] font-sans font-medium tracking-[0.12em] uppercase text-text-muted whitespace-nowrap">
         {trade}
       </span>
-      <span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />
+      <span className="text-accent/50 font-sans font-light text-lg leading-none select-none flex-shrink-0">/</span>
     </span>
   );
 }

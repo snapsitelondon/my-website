@@ -53,6 +53,11 @@ body {
   mix-blend-mode: overlay;
 }
 
+/* Balanced text wrapping for headlines */
+h1, h2, h3 {
+  text-wrap: balance;
+}
+
 /* Section fade-up utility */
 .fade-section {
   opacity: 0;

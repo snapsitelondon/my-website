@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 
 const links = [
   { label: "How it works", href: "#how-it-works" },
@@ -64,13 +64,9 @@ export default function Footer() {
                     hello@snapsite.co.uk
                   </a>
                 </li>
-                <li className="flex items-center gap-3 text-text-muted text-sm font-sans hover:text-text transition-colors group">
-                  <Phone size={14} className="text-text-subtle group-hover:text-accent transition-colors" />
-                  <a href="tel:+441234567890">0800 123 4567</a>
-                </li>
                 <li className="flex items-start gap-3 text-text-muted text-sm font-sans">
                   <MapPin size={14} className="text-text-subtle mt-0.5 flex-shrink-0" />
-                  <span>Registered in England &amp; Wales</span>
+                  <span>United Kingdom</span>
                 </li>
               </ul>
             </div>
